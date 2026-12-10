@@ -12,6 +12,13 @@ A mobile app for running a gym: **members, memberships, payments, attendance, tr
 
 > This repository holds **both parts**: the **server (API)** at the top level, and the **Flutter app** in [`gym_app/`](gym_app/) (it has [its own README](gym_app/README.md)). The app talks to the server over HTTPS.
 
+## Project team
+
+| Name | Student ID |
+|---|---|
+| Sabbir Hasan Ahad | 0242310005171018 |
+| Farhan Israk Akash | 221-50-111 |
+
 ---
 
 ## 1. Features
@@ -178,4 +185,4 @@ The database includes demo users for testing: an **admin**, two **trainers** and
 
 ---
 
-*Developed by **Sabbir Hasan Ahad**. Course project: Gym Management System (Flutter + Node.js + MySQL).*
+*Developed by **Sabbir Hasan Ahad** (0242310005171018) and **Farhan Israk Akash** (221-50-111). Course project: Gym Management System (Flutter + Node.js + MySQL).*
