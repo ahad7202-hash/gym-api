@@ -10,7 +10,7 @@ A mobile app for running a gym: **members, memberships, payments, attendance, tr
 | **Hosting** | Render (API) + TiDB Cloud Starter (database), both on free plans |
 | **Live API** | `https://gym-api-jz9k.onrender.com/api` (health check: `/api/health`) |
 
-> This repository holds the **server (API)**. The Flutter app talks to it over HTTPS, and the app's source lives in the `gym_app` project.
+> This repository holds **both parts**: the **server (API)** at the top level, and the **Flutter app** in [`gym_app/`](gym_app/) (it has [its own README](gym_app/README.md)). The app talks to the server over HTTPS.
 
 ---
 
@@ -122,6 +122,7 @@ Base URL: `/api`. Except `auth`, every route needs the header `Authorization: Be
 
 ```
 gym-api/
+├── gym_app/                # 📱 Flutter app (screens, workout timer, demos) - see gym_app/README.md
 ├── server.js               # Express app: routes, error handling, start-up, watchdog
 ├── config/db.js            # MySQL pool (local XAMPP or TiDB via DATABASE_URL, TLS)
 ├── middleware/auth.js      # JWT check + role check (authorize)
