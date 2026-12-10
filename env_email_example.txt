@@ -1,0 +1,17 @@
+# EMAIL settings for "Forgot password?" - add these lines to gym_api\.env
+# (open .env with Notepad, paste at the end, fill in your values, save,
+#  then run 6_stop_server.bat and 2_start_server.bat).
+#
+# Gmail: turn on 2-Step Verification, then create an "App password" at
+# https://myaccount.google.com/apppasswords  (16 letters). Use THAT here,
+# not your normal Gmail password.
+#
+# Until this is set up, reset codes are written to gym_api\server_log.txt
+# (line "PASSWORD RESET CODE for ...") so the admin can give the code to the member.
+
+GYM_NAME=Gym Manager
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=yourgym@gmail.com
+SMTP_PASS=your16letterapppassword
+MAIL_FROM="Gym Manager" <yourgym@gmail.com>
